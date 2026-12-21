@@ -1,0 +1,46 @@
+# Operating system and editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Node and test artefacts (the page itself has no build step)
+node_modules/
+npm-debug.log*
+yarn-error.log*
+coverage/
+.nyc_output/
+
+# Local-first data: travel logs, favourites, exports, and dream notes stay private
+*.local.json
+*.local.md
+favourites*.json
+favorites*.json
+travel-log*.json
+travel-log*.md
+itineraries/
+dream-journal/
+exports/
+*.export.json
+
+# Build and deployment output
+dist/
+build/
+out/
+_site/
+
+# Temporary files and archives
+*.tmp
+*.temp
+*.log
+*.zip
+*.tar.gz
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
