@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ARA 3044 · Fantasy Guide · Portals</title><meta name="description" content="Doors, holes and thresholds into other worlds of fiction.">
+<style>
+:root{--c:#0369a1;--soft:#e0f2fe}*{box-sizing:border-box}body{margin:0;font-family:system-ui,sans-serif;background:var(--soft);color:#1c1917}
+header{background:var(--c);color:#fff;padding:1.2rem}header h1{margin:.2rem 0;font-size:1.5rem}.icon{font-size:2.2rem}
+main{max-width:960px;margin:auto;padding:1rem;display:grid;gap:1rem}section{background:#fff;border-radius:14px;padding:1rem;box-shadow:0 2px 8px #0002}
+button,select,input,textarea{font:inherit;padding:.45rem .6rem;border-radius:8px;border:1px solid #a8a29e}button{background:var(--c);color:#fff;border:0;cursor:pointer;margin:.15rem}
+button.ghost{background:#fff;color:var(--c);border:1px solid var(--c)}button.done{opacity:.45}
+.card{border:1px solid #e7e5e4;border-radius:10px;padding:.7rem;margin:.5rem 0}label{display:block;margin:.4rem 0}
+textarea{width:100%;min-height:90px}footer{text-align:center;padding:1rem;color:#57534e}
+.layout1 section{border-left:6px solid var(--c)}.layout2 section{border-top:6px solid var(--c)}
+.layout3 main{max-width:760px}.layout3 section{border-radius:4px}.layout4 section{border:2px dashed var(--c)}
+.tl{border-left:4px solid var(--c);margin-left:.6rem;padding-left:1rem}.tl div{margin:.6rem 0}
+</style></head><body class="layout4">
+<header><div class="icon">🌀</div><h1 id="h1"></h1><p id="tag"></p>
+<label>🌐 <select id="lang"><option value="en">English</option><option value="pt">Português</option><option value="es">Español</option></select></label></header>
+<main>
+<section><h2 id="toolH"></h2><div id="tool" data-tool="portals"></div></section>
+<section><h2 id="factsH"></h2><input id="q" type="search" style="width:100%"><div id="facts"></div></section>
+<section><h2 id="quizH"></h2><div id="quiz"></div><button id="check"></button> <strong id="score"></strong><div id="feedback"></div></section>
+<section><h2 id="notesH"></h2><textarea id="notes"></textarea><p id="saveNote"></p></section>
+</main><footer>ARA 3044 · <a href="https://allyxzs.github.io/ara3099/" id="home"></a></footer>
+<script>
+const D={"num": 3044, "role": 4, "theme": "portals", "kind": "map", "content": {"facts": [{"en": "In C. S. Lewis's The Lion, the Witch and the Wardrobe (1950), Lucy enters Narnia through a wardrobe.", "es": "En El león, la bruja y el armario (1950), de C. S. Lewis, Lucy entra en Narnia por un armario.", "pt": "Em O Leão, a Feiticeira e o Guarda-Roupa (1950), de C. S. Lewis, Lúcia entra em Nárnia por um guarda-roupa."}, {"en": "Alice falls down a rabbit hole into Wonderland in Lewis Carroll's novel of 1865.", "es": "Alicia cae por una madriguera de conejo hasta el País de las Maravillas en la novela de Lewis Carroll de 1865.", "pt": "Alice cai por uma toca de coelho até o País das Maravilhas no romance de Lewis Carroll de 1865."}, {"en": "In Carroll's sequel Through the Looking-Glass (1871), Alice steps through a mirror into a chess-like world.", "es": "En la secuela de Carroll, A través del espejo (1871), Alicia atraviesa un espejo hacia un mundo parecido a un tablero de ajedrez.", "pt": "Na continuação de Carroll, Através do Espelho (1871), Alice atravessa um espelho para um mundo parecido com um tabuleiro de xadrez."}, {"en": "A tornado carries Dorothy's house to the Land of Oz in L. Frank Baum's The Wonderful Wizard of Oz (1900).", "es": "Un tornado lleva la casa de Dorothy a la Tierra de Oz en El maravilloso mago de Oz (1900), de L. Frank Baum.", "pt": "Um tornado leva a casa de Dorothy para a Terra de Oz em O Mágico de Oz (1900), de L. Frank Baum."}, {"en": "The 1994 film Stargate imagines a ring-shaped device that opens a wormhole to another planet; it is science fiction, not real technology.", "es": "La película Stargate (1994) imagina un dispositivo en forma de anillo que abre un agujero de gusano a otro planeta; es ciencia ficción, no tecnología real.", "pt": "O filme Stargate (1994) imagina um dispositivo em forma de anel que abre um buraco de minhoca para outro planeta; é ficção científica, não tecnologia real."}, {"en": "In Harry Potter and the Philosopher's Stone (1997), students reach the Hogwarts train through Platform Nine and Three-Quarters at King's Cross.", "es": "En Harry Potter y la piedra filosofal (1997), los alumnos llegan al tren de Hogwarts por el Andén Nueve y Tres Cuartos, en King's Cross.", "pt": "Em Harry Potter e a Pedra Filosofal (1997), os alunos chegam ao trem de Hogwarts pela Plataforma Nove e Três Quartos, em King's Cross."}], "items": [{"detail": {"en": "An ordinary piece of furniture hiding a snowy forest beyond the coats. The most domestic portal in fantasy literature.", "es": "Un mueble común que esconde un bosque nevado tras los abrigos. El portal más doméstico de la literatura fantástica.", "pt": "Um móvel comum que esconde uma floresta nevada atrás dos casacos. O portal mais doméstico da literatura fantástica."}, "name": {"en": "Wardrobe Door", "es": "Puerta del Armario", "pt": "Porta do Guarda-Roupa"}}, {"detail": {"en": "A fall that is also a beginning: curiosity pulls Alice into nonsense logic. The phrase now means any deep, strange detour.", "es": "Una caída que también es un comienzo: la curiosidad lleva a Alicia a una lógica absurda. La expresión hoy significa cualquier desvío profundo y extraño.", "pt": "Uma queda que também é um começo: a curiosidade puxa Alice para uma lógica absurda. A expressão hoje significa qualquer desvio profundo e estranho."}, "name": {"en": "Rabbit Hole", "es": "Madriguera del Conejo", "pt": "Toca do Coelho"}}, {"detail": {"en": "A reflective surface that becomes a doorway to a reversed world. Mirrors in tales often show truth as well as passage.", "es": "Una superficie reflectante que se vuelve puerta a un mundo invertido. Los espejos en los cuentos a menudo muestran la verdad y el paso.", "pt": "Uma superfície reflexiva que vira porta para um mundo invertido. Espelhos nos contos muitas vezes mostram a verdade e a passagem."}, "name": {"en": "Magic Mirror", "es": "Espejo Mágico", "pt": "Espelho Mágico"}}, {"detail": {"en": "Wind, whirlpools and lightning sweep travellers between worlds. Nature itself acts as the doorkeeper.", "es": "Viento, remolinos y rayos llevan viajeros entre mundos. La propia naturaleza hace de portera.", "pt": "Vento, redemoinhos e raios levam viajantes entre mundos. A própria natureza faz o papel de porteira."}, "name": {"en": "Storm Portal", "es": "Portal de la Tormenta", "pt": "Portal da Tempestade"}}, {"detail": {"en": "A circular technological gate of science fiction, dialled like a telephone to distant worlds. Pure invention, inspired by wormhole ideas in physics.", "es": "Una puerta circular tecnológica de la ciencia ficción, marcada como un teléfono hacia mundos lejanos. Invención pura, inspirada en ideas de agujeros de gusano de la física.", "pt": "Um portal circular tecnológico da ficção científica, discado como um telefone para mundos distantes. Invenção pura, inspirada em ideias de buracos de minhoca da física."}, "name": {"en": "Ring Gate", "es": "Puerta Anular", "pt": "Portal em Anel"}}, {"detail": {"en": "A secret threshold inside a busy real station, visible only to those who know. It turns an everyday commute into a rite of passage.", "es": "Un umbral secreto dentro de una estación real concurrida, visible solo para quien lo conoce. Convierte un trayecto cotidiano en rito de paso.", "pt": "Um limiar secreto dentro de uma estação real movimentada, visível só para quem conhece. Transforma um trajeto cotidiano em rito de passagem."}, "name": {"en": "Hidden Platform", "es": "Andén Oculto", "pt": "Plataforma Escondida"}}], "name": {"en": "Portals", "es": "Portales", "pt": "Portais"}, "quiz": [{"answer": 0, "options": [{"en": "Through a wardrobe", "es": "Por un armario", "pt": "Por um guarda-roupa"}, {"en": "Down a rabbit hole", "es": "Por una madriguera de conejo", "pt": "Por uma toca de coelho"}, {"en": "On a tornado", "es": "En un tornado", "pt": "Num tornado"}], "q": {"en": "How does Lucy first reach Narnia?", "es": "¿Cómo llega Lucy a Narnia por primera vez?", "pt": "Como Lúcia chega a Nárnia pela primeira vez?"}}, {"answer": 1, "options": [{"en": "A mirror", "es": "Un espejo", "pt": "Um espelho"}, {"en": "A tornado", "es": "Un tornado", "pt": "Um tornado"}, {"en": "A train platform", "es": "Un andén de tren", "pt": "Uma plataforma de trem"}], "q": {"en": "What carries Dorothy to Oz in Baum's 1900 novel?", "es": "¿Qué lleva a Dorothy a Oz en la novela de Baum de 1900?", "pt": "O que leva Dorothy a Oz no romance de Baum de 1900?"}}, {"answer": 2, "options": [{"en": "A wardrobe", "es": "Un armario", "pt": "Um guarda-roupa"}, {"en": "A ring-shaped gate", "es": "Una puerta en forma de anillo", "pt": "Um portal em forma de anel"}, {"en": "A rabbit hole", "es": "Una madriguera de conejo", "pt": "Uma toca de coelho"}], "q": {"en": "Alice reaches Wonderland by falling down what?", "es": "¿Alicia llega al País de las Maravillas cayendo por dónde?", "pt": "Alice chega ao País das Maravilhas caindo por onde?"}}], "tagline": {"en": "Doors, holes and thresholds into other worlds of fiction.", "es": "Puertas, agujeros y umbrales hacia otros mundos de ficción.", "pt": "Portas, buracos e limiares para outros mundos da ficção."}, "terms": [{"def": {"en": "A subgenre where characters travel from our world into a fantastic one.", "es": "Un subgénero donde los personajes viajan de nuestro mundo a uno fantástico.", "pt": "Um subgênero em que personagens viajam do nosso mundo para um mundo fantástico."}, "term": {"en": "Portal Fantasy", "es": "Fantasía de Portal", "pt": "Fantasia de Portal"}}, {"def": {"en": "The boundary point between the ordinary world and the adventure beyond.", "es": "El punto límite entre el mundo común y la aventura más allá.", "pt": "O ponto de fronteira entre o mundo comum e a aventura além dele."}, "term": {"en": "Threshold", "es": "Umbral", "pt": "Limiar"}}, {"def": {"en": "A hypothetical tunnel through spacetime; a concept from physics, not an observed object.", "es": "Un túnel hipotético a través del espacio-tiempo; un concepto de la física, no un objeto observado.", "pt": "Um túnel hipotético pelo espaço-tempo; um conceito da física, não um objeto observado."}, "term": {"en": "Wormhole", "es": "Agujero de Gusano", "pt": "Buraco de Minhoca"}}, {"def": {"en": "An invented world with its own consistent rules, as Tolkien described it.", "es": "Un mundo inventado con reglas propias y consistentes, como lo describió Tolkien.", "pt": "Um mundo inventado com regras próprias e consistentes, como Tolkien o descreveu."}, "term": {"en": "Secondary World", "es": "Mundo Secundario", "pt": "Mundo Secundário"}}]}, "str": {"en": {"facts": "Facts & lore", "search": "Search facts…", "quiz": "Quiz", "score": "Score", "check": "Check answers", "tool": "Creative tool", "notes": "My notes", "fav": "Favorite", "save": "Saved locally in your browser.", "correct": "Correct!", "wrong": "Not quite.", "home": "Catalog hub", "generate": "Generate", "again": "Generate another", "seed": "Seed word (optional)", "name": "Name", "title": "Title", "detail": "Detail", "date": "Date", "add": "Add entry", "records": "My journal", "remove": "Remove", "question": "Ask a fictional question…", "oracleNote": "Fictional oracle for fun and storytelling — not a prediction.", "mapNote": "Imaginary map generated from your seed.", "power": "Power", "wisdom": "Wisdom", "courage": "Courage", "mystery": "Mystery", "sheet": "Character sheet", "elements": "Elements", "copyHint": "Copy your creation into your notes to keep it."}, "pt": {"facts": "Fatos & folclore", "search": "Buscar fatos…", "quiz": "Quiz", "score": "Pontos", "check": "Conferir respostas", "tool": "Ferramenta criativa", "notes": "Minhas notas", "fav": "Favorito", "save": "Salvo localmente no seu navegador.", "correct": "Correto!", "wrong": "Não foi dessa vez.", "home": "Hub catálogo", "generate": "Gerar", "again": "Gerar outro", "seed": "Palavra-semente (opcional)", "name": "Nome", "title": "Título", "detail": "Detalhe", "date": "Data", "add": "Adicionar registro", "records": "Meu diário", "remove": "Remover", "question": "Faça uma pergunta fictícia…", "oracleNote": "Oráculo fictício, para diversão e histórias — não é previsão.", "mapNote": "Mapa imaginário gerado da sua semente.", "power": "Poder", "wisdom": "Sabedoria", "courage": "Coragem", "mystery": "Mistério", "sheet": "Ficha de personagem", "elements": "Elementos", "copyHint": "Copie sua criação para as notas para guardá-la."}, "es": {"facts": "Datos y folclore", "search": "Buscar datos…", "quiz": "Cuestionario", "score": "Puntos", "check": "Revisar respuestas", "tool": "Herramienta creativa", "notes": "Mis notas", "fav": "Favorito", "save": "Guardado localmente en tu navegador.", "correct": "¡Correcto!", "wrong": "No es esa.", "home": "Hub catálogo", "generate": "Generar", "again": "Generar otro", "seed": "Palabra semilla (opcional)", "name": "Nombre", "title": "Título", "detail": "Detalle", "date": "Fecha", "add": "Añadir registro", "records": "Mi diario", "remove": "Quitar", "question": "Haz una pregunta ficticia…", "oracleNote": "Oráculo ficticio, para divertirse e inventar historias: no es una predicción.", "mapNote": "Mapa imaginario generado desde tu semilla.", "power": "Poder", "wisdom": "Sabiduría", "courage": "Valor", "mystery": "Misterio", "sheet": "Ficha de personaje", "elements": "Elementos", "copyHint": "Copia tu creación en tus notas para guardarla."}}, "toolTitle": {"en": "Portal map", "pt": "Mapa de portais", "es": "Mapa de portales"}, "roleNames": {"en": "Fantasy Guide", "pt": "Guia da Fantasia", "es": "Guía de la Fantasía"}};
+const NS='ara3044:';
+let lang=localStorage.getItem(NS+'lang')||'en';
+const $=id=>document.getElementById(id);
+const S=()=>D.str[lang], C=()=>D.content;
+const escH=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+function elementsHTML(){return '<h3>'+S().elements+'</h3>'+C().items.map(i=>`<div class="card"><strong>${escH(i.name[lang])}</strong><br>${escH(i.detail[lang])}</div>`).join('')+'<h3>'+S().facts+'</h3>'+C().terms.map(t=>`<div class="card"><strong>${escH(t.term[lang])}</strong> — ${escH(t.def[lang])}</div>`).join('')}
+const SYL=['ara','bel','cor','dra','el','fen','gal','hal','ith','jor','kel','lum','mir','nor','or','pel','quel','rin','sel','thor','ul','vel','wyn','yor','zel','an','is','on','ia','ea'];
+function seeded(str){let h=2166136261;for(const c of String(str)){h^=c.codePointAt(0);h=Math.imul(h,16777619)}return()=>{h=Math.imul(h^h>>>15,2246822507);h^=h>>>13;return(h>>>0)/4294967296}}
+function makeName(r){const n=2+Math.floor(r()*2);let s='';for(let i=0;i<n;i++)s+=SYL[Math.floor(r()*SYL.length)];return s[0].toUpperCase()+s.slice(1)}
+function pick(r,a){return a[Math.floor(r()*a.length)]}
+function tool(){
+ const el=$('tool'), k=D.kind;
+ if(k==='gen'||k==='story'){
+  el.innerHTML=`<label>${S().seed} <input id="seed"></label><button id="gen">${S().generate}</button><div class="card" id="out"></div><p><small>${S().copyHint}</small></p>${elementsHTML()}`;
+  $('gen').onclick=()=>{const r=seeded(($('seed').value||Math.random())+D.num);const i=pick(r,C().items),t=pick(r,C().terms),f=pick(r,C().facts)[lang];
+   $('out').innerHTML=`<strong>${makeName(r)}</strong> — ${escH(i.name[lang])}<br>${escH(i.detail[lang])}<br><em>${escH(t.term[lang])}: ${escH(t.def[lang])}</em><br>${escH(f)}`};
+ }
+ else if(k==='journal'){
+  el.innerHTML=`<label>${S().date} <input id="d1" type="date"></label><label>${S().title} <input id="t1"></label><label>${S().detail} <input id="t2"></label>
+  <button id="add">${S().add}</button> <button id="gen" class="ghost">${S().generate}</button><div class="card" id="out"></div><h3>${S().records}</h3><ul id="list"></ul>${elementsHTML()}`;
+  const draw=()=>{const a=JSON.parse(localStorage.getItem(NS+'journal')||'[]');
+   $('list').innerHTML=a.map((r,x)=>`<li><strong>${escH(r.d||'')}</strong> ${escH(r.t)} — ${escH(r.x)} <button data-rm="${x}" class="ghost">${S().remove}</button></li>`).join('');
+   $('list').querySelectorAll('[data-rm]').forEach(b=>b.onclick=()=>{a.splice(+b.dataset.rm,1);localStorage.setItem(NS+'journal',JSON.stringify(a));draw()})};
+  $('add').onclick=()=>{if(!$('t1').value.trim())return;const a=JSON.parse(localStorage.getItem(NS+'journal')||'[]');
+   a.unshift({d:$('d1').value,t:$('t1').value,x:$('t2').value});localStorage.setItem(NS+'journal',JSON.stringify(a));$('t1').value=$('t2').value='';draw()};
+  $('gen').onclick=()=>{const r=seeded(Math.random()+D.num);const i=pick(r,C().items);$('out').textContent=i.name[lang]+': '+i.detail[lang]};
+  draw();
+ }
+ else if(k==='sheet'){
+  el.innerHTML=`<label>${S().name} <input id="nm"></label><label>${S().title} <select id="sel">${C().items.map((i,x)=>`<option value="${x}">${escH(i.name[lang])}</option>`).join('')}</select></label>
+  ${['power','wisdom','courage','mystery'].map(a=>`<label>${S()[a]} <input type="range" id="st-${a}" min="1" max="10" value="5"> <span id="v-${a}">5</span></label>`).join('')}
+  <button id="gen">${S().generate}</button><div class="card" id="out"></div><p><small>${S().copyHint}</small></p>${elementsHTML()}`;
+  ['power','wisdom','courage','mystery'].forEach(a=>$('st-'+a).oninput=e=>$('v-'+a).textContent=e.target.value);
+  $('gen').onclick=()=>{const i=C().items[$('sel').value];const r=seeded(($('nm').value||'x')+D.num);
+   const stats=['power','wisdom','courage','mystery'].map(a=>S()[a]+' '+'★'.repeat(+$('st-'+a).value)).join(' · ');
+   $('out').innerHTML=`<strong>${escH($('nm').value||makeName(r))}</strong> — ${escH(i.name[lang])}<br>${escH(i.detail[lang])}<br>${stats}`};
+ }
+ else if(k==='map'){
+  el.innerHTML=`<label>${S().seed} <input id="seed"></label><button id="gen">${S().generate}</button><p><small>${S().mapNote}</small></p><div id="map"></div><div class="card" id="out"></div>${elementsHTML()}`;
+  const draw=()=>{const r=seeded(($('seed').value||'ara')+D.num);const cells=[];
+   const glyphs=['·','·','🌲','⛰️','🌊','🏰','✨','🌀','💎','🌙'];
+   for(let y=0;y<10;y++){let row='';for(let x=0;x<16;x++)row+=pick(r,glyphs)+' ';cells.push(row)}
+   $('map').innerHTML=`<pre style="font-size:1.15rem;line-height:1.5;overflow-x:auto;background:#111827;color:#e5e7eb;padding:1rem;border-radius:12px">${cells.join(String.fromCharCode(10))}</pre>`;
+   const i=pick(r,C().items);$('out').innerHTML=`<strong>${makeName(r)}</strong> — ${escH(i.name[lang])}<br>${escH(i.detail[lang])}`};
+  $('gen').onclick=draw;draw();
+ }
+ else if(k==='oracle'){
+  el.innerHTML=`<label>${S().question} <input id="q1" style="width:100%"></label><button id="gen">${S().generate}</button>
+  <div class="card" id="out"></div><p><small>${S().oracleNote}</small></p>${elementsHTML()}`;
+  $('gen').onclick=()=>{const r=seeded(($('q1').value||Math.random())+D.num+Date.now()%7);const i=pick(r,C().items),t=pick(r,C().terms);
+   $('out').innerHTML=`🔮 <strong>${escH(i.name[lang])}</strong><br>${escH(i.detail[lang])}<br><em>${escH(t.term[lang])}: ${escH(t.def[lang])}</em>`};
+ }
+ else if(k==='maze'){
+  el.innerHTML=`<button id="gen">${S().again}</button><div id="maze" style="font-size:1.3rem;line-height:1.35;margin-top:.6rem"></div><p id="msg"></p>${elementsHTML()}`;
+  let grid=[],px=1,py=1;
+  const draw=()=>{$('maze').innerHTML=grid.map((row,y)=>row.map((c,x)=>(x===px&&y===py)?'🧙':c).join('')).join('<br>')};
+  const build=()=>{const W=15,H=11;grid=Array.from({length:H},()=>Array(W).fill('⬛'));
+   const r=seeded(Math.random()+D.num);const stack=[[1,1]];grid[1][1]='⬜';
+   while(stack.length){const [x,y]=stack[stack.length-1];const dirs=[[2,0],[-2,0],[0,2],[0,-2]].filter(([dx,dy])=>x+dx>0&&x+dx<W-1&&y+dy>0&&y+dy<H-1&&grid[y+dy][x+dx]==='⬛');
+    if(!dirs.length){stack.pop();continue}const [dx,dy]=pick(r,dirs);grid[y+dy/2][x+dx/2]='⬜';grid[y+dy][x+dx]='⬜';stack.push([x+dx,y+dy])}
+   grid[H-2][W-2]='💎';px=1;py=1;$('msg').textContent='';draw()};
+  $('gen').onclick=build;build();
+  el.tabIndex=0;el.onkeydown=e=>{const d={ArrowUp:[0,-1],ArrowDown:[0,1],ArrowLeft:[-1,0],ArrowRight:[1,0]}[e.key];if(!d)return;e.preventDefault();
+   const nx=px+d[0],ny=py+d[1];if(grid[ny]&&grid[ny][nx]!=='⬛'){px=nx;py=ny;draw();if(grid[py][px]==='💎')$('msg').textContent='💎 '+S().correct}};
+ }
+ else if(k==='hunt'){
+  el.innerHTML=`<button id="gen">${S().generate}</button><div class="card" id="out"></div><div id="opts"></div><p id="msg"></p>${elementsHTML()}`;
+  let target=0,step=0;
+  const start=()=>{step=0;const r=seeded(Math.random()+D.num);target=Math.floor(r()*C().items.length);next()};
+  const next=()=>{const i=C().items[target];$('out').textContent=(step+1)+'/3 — '+i.detail[lang];
+   $('opts').innerHTML=C().items.map((it,x)=>`<button data-x="${x}" class="ghost">${escH(it.name[lang])}</button>`).join('');
+   $('opts').querySelectorAll('button').forEach(b=>b.onclick=()=>{if(+b.dataset.x===target){step++;$('msg').textContent=S().correct;
+     if(step>=3){$('out').textContent='💎 '+S().correct;$('opts').innerHTML=''}else{target=(target+1+Math.floor(Math.random()*5))%C().items.length;next()}}
+    else $('msg').textContent=S().wrong})};
+  $('gen').onclick=start;start();
+ }
+}
+function render(){
+ document.documentElement.lang=lang==='pt'?'pt-BR':lang;$('lang').value=lang;
+ $('h1').textContent=`ARA ${D.num} · ${D.roleNames[lang]} · ${C().name[lang]}`;$('tag').textContent=C().tagline[lang];
+ $('toolH').textContent=S().tool+': '+D.toolTitle[lang];$('factsH').textContent=S().facts;$('q').placeholder=S().search;
+ $('quizH').textContent=S().quiz;$('check').textContent=S().check;$('notesH').textContent=S().notes;$('saveNote').textContent=S().save;$('home').textContent=S().home;
+ const favs=JSON.parse(localStorage.getItem(NS+'favs')||'[]');
+ const drawFacts=()=>{const q=$('q').value.toLowerCase();$('facts').innerHTML=C().facts.map((f,i)=>({f,i})).filter(x=>x.f[lang].toLowerCase().includes(q)).map(x=>`<div class="card">${escH(x.f[lang])} <button data-fav="${x.i}">${favs.includes(x.i)?'★':'☆'} ${S().fav}</button></div>`).join('');
+  $('facts').querySelectorAll('[data-fav]').forEach(b=>b.onclick=()=>{const i=+b.dataset.fav;const a=JSON.parse(localStorage.getItem(NS+'favs')||'[]');const j=a.indexOf(i);j<0?a.push(i):a.splice(j,1);localStorage.setItem(NS+'favs',JSON.stringify(a));render()})};
+ $('q').oninput=drawFacts;drawFacts();
+ $('quiz').innerHTML=C().quiz.map((qq,i)=>`<div class="card"><p>${escH(qq.q[lang])}</p>${qq.options.map((o,j)=>`<label><input type="radio" name="q${i}" value="${j}"> ${escH(o[lang])}</label>`).join('')}</div>`).join('');
+ $('score').textContent=S().score+': '+(localStorage.getItem(NS+'score')||'0');
+ tool();
+}
+$('check').onclick=()=>{let sc=0;const fb=C().quiz.map((qq,i)=>{const sel=document.querySelector(`input[name=q${i}]:checked`);const ok=sel&&+sel.value===qq.answer;if(ok)sc++;return (i+1)+'. '+(ok?S().correct:S().wrong)});localStorage.setItem(NS+'score',sc);$('score').textContent=S().score+': '+sc+'/3';$('feedback').innerHTML=fb.join('<br>')};
+$('lang').onchange=e=>{lang=e.target.value;localStorage.setItem(NS+'lang',lang);render()};
+$('notes').value=localStorage.getItem(NS+'notes')||'';$('notes').oninput=e=>localStorage.setItem(NS+'notes',e.target.value);
+render();
+</script></body></html>
